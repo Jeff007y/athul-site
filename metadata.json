@@ -1,0 +1,6 @@
+{
+  "name": "Athul Krishna — Photography, Film & Editing",
+  "description": "Minimalist dark-mode portfolio for Athul Krishna (@mr_malickan), photographer, videographer, and visual editor showcasing pinned works, interactive full-screen media viewers, color grading lab, behind-the-scenes journal, and client booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
